@@ -1,0 +1,7 @@
+{
+  "name": "SBC Live Standalone",
+  "content_in_root": true,
+  "filename": "sbc-live-standalone.js",
+  "render_readme": true,
+  "homeassistant": ">=2023.1.0"
+}
