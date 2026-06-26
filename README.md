@@ -50,3 +50,4 @@ Adjust if needed:
 
 - This standalone build does not require installing the original `slider-button-card`.
 - Derived from `custom-cards/slider-button-card` (MIT).
+-   https://github.com/mattieha/slider-button-card
